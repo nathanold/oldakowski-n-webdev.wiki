@@ -9,4 +9,4 @@ Heroku: [https://oldakowski-webdev.herokuapp.com](https://oldakowski-webdev.hero
 
 Project Link:
 
-Assignment Link:
+Assignment Link: [https://oldakowski-webdev.herokuapp.com/assignment/index.html](https://oldakowski-webdev.herokuapp.com/assignment/index.html)
